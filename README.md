@@ -1,5 +1,9 @@
 # 钟毓汉字字帖生成器（Electron 版）
 
+> **本仓库已合并到 [zhongyu_copybook](https://github.com/pollybird/zhongyu_copybook)，不再更新。**
+> 中文字帖已并入「钟毓字帖生成器」3.0.0，中英文帖可在同一程序内一键切换，请到合并后的仓库获取最新版本与安装包：
+> GitHub <https://github.com/pollybird/zhongyu_copybook> ｜ GitCode <https://gitcode.com/pollybird/zhongyu_copybook> ｜ Gitee <https://gitee.com/pollybird/zhongyu_copybook>
+
 **中文** | [English](README_EN.md)
 
 生成汉字字帖的桌面应用。输入汉字内容，选择格子类型与生成模式，即可实时预览，并可直接打印、打印预览或导出为 PDF。

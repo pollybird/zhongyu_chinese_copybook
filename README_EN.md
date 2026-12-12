@@ -1,5 +1,9 @@
 # Zhongyu Chinese Copybook Generator (Electron Edition)
 
+> **This repository has been merged into [zhongyu_copybook](https://github.com/pollybird/zhongyu_copybook) and is no longer updated.**
+> Chinese copybooks are now part of "Zhongyu Copybook Generator" 3.0.0, where English and Chinese copybooks can be switched in one app. Get the latest version and installers from the merged repository:
+> GitHub <https://github.com/pollybird/zhongyu_copybook> | GitCode <https://gitcode.com/pollybird/zhongyu_copybook> | Gitee <https://gitee.com/pollybird/zhongyu_copybook>
+
 [中文](README.md) | **English**
 
 A desktop application that generates Chinese character copybooks. Enter Chinese text, pick a grid type and a generation mode, preview in real time, then print directly or export to PDF.
